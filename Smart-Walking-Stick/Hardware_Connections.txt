@@ -1,0 +1,43 @@
+# Hardware Connections for Smart Walking Stick
+
+Below is the complete wiring guide based on the ESP32 microcontroller and the defined pins in the source code.
+
+## 1. Ultrasonic Sensor 1 (Front-top side)
+Used for detecting forward obstacles (walls, hanging objects).
+* VCC  -> 5V / VIN on ESP32
+* GND  -> GND on ESP32
+* TRIG -> Pin 25 
+* ECHO -> Pin 26
+
+## 2. Ultrasonic Sensor 2 (Middle)
+Used for detecting waist/knee-level obstacles.
+* VCC  -> 5V / VIN on ESP32
+* GND  -> GND on ESP32
+* TRIG -> Pin 27 
+* ECHO -> Pin 14
+
+## 3. Ultrasonic Sensor 3 (Bottom)
+Used for detecting ground-level hazards (steps, potholes).
+* VCC  -> 5V / VIN on ESP32
+* GND  -> GND on ESP32
+* TRIG -> Pin 32 
+* ECHO -> Pin 33
+
+## 4. MPU6050 (Accelerometer & Gyroscope)
+Used for fall and tip-over detection via I2C communication.
+* VCC  -> 3.3V on ESP32
+* GND  -> GND on ESP32
+* SDA  -> Pin 21 (ESP32 Default I2C SDA)
+* SCL  -> Pin 22 (ESP32 Default I2C SCL)
+
+## 5. Piezo Buzzer
+Used for dynamic audio alerts.
+* Positive (+) -> Pin 12 
+* Negative (-) -> GND on ESP32
+
+## 6. Power Supply (5V Rechargeable Battery)
+* Battery Positive (+) -> VIN / 5V pin on ESP32
+* Battery Negative (-) -> GND on ESP32
+
+---
+Note: Ensure all GND (Ground) pins from the sensors, buzzer, MPU6050, and battery are connected together to share a common ground with the ESP32.
