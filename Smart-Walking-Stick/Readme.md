@@ -1,4 +1,4 @@
-# Smart Walking Stick for Visually Impaired People
+## Smart Walking Stick for Visually Impaired People
 
 ## Overview
 The Smart Walking Stick is an assistive device designed to enhance the safety, independence, and confidence of visually impaired individuals.Traditional mobility aids fail to detect obstacles beyond immediate reach or identify ground-level hazards. This project upgrades the traditional cane by integrating multi-directional obstacle detection and real-time fall detection using an ESP32 microcontroller and embedded sensors.
